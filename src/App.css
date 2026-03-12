@@ -1,1 +1,38 @@
 /* Add your custom css here */
+body {
+    background-image: linear-gradient(135deg, #1a3a52 0%, #3d5a80 50%, #667ea8 100%);
+    background-attachment: fixed;
+    font:100%/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+#title-card {
+    text-align: center;
+    color: black;
+}
+
+.card{
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.25);
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
